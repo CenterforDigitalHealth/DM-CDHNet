@@ -19,8 +19,6 @@
 
 # Project documentation, dependencies and configuration.
 AGENTS.md
-LICENSE
-LICENSE.*
 requirements-analysis.txt
 evaluation_policy.json
 
